@@ -1,0 +1,24 @@
+Retro Cyber SFX Mega-Pack - Commercial Royalty-Free License
+Copyright (c) 2026 Lackin
+
+The 80 WAV sound effects in this pack were synthesized by Lackin and are released
+for royalty-free use under the following terms (commercial use included).
+
+You may:
+1. Use the sound effects in personal and commercial projects, including games you
+   sell or publish, videos, apps, streams, and prototypes.
+2. Modify, edit, layer, rename, pitch, and combine the sounds.
+3. Ship the sounds inside your finished product (game build, video, app).
+4. Use them in Godot, Unity, Unreal, GameMaker, HTML5/JavaScript, and any other engine.
+No attribution is required. No royalties are owed.
+
+You may not:
+1. Resell, redistribute, or share the pack itself, or a substantially unchanged
+   copy of these WAV files, as a standalone sound library, asset pack, or sample pack.
+2. Claim the raw files as your own sound library for resale.
+
+The pack is provided as is, without warranty of any kind.
+
+CC0 note: you are free to use the sounds in your projects without restriction
+beyond the redistribution limit above. If you need a public-domain dedication
+for a specific project, contact Lackin via the store page.
